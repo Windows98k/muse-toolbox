@@ -7,3 +7,7 @@
 - 作用：清理 C 盘，脚本 `clean_c_drive.ps1` + `run_clean.bat`
 - 状态：待验证 —— 第一轮已清约 10GB；第 [5] 步（DriverStore 旧 NVIDIA 驱动清理，只留最新）待确认
 - 入库条件：第 [5] 步验证通过后入库
+
+## 已入库记录
+
+- 2026-11-23：`faq/windows-local-ai.md` — Windows 本地 AI 与 Python 实测问答（pip 代理报错、llama-cpp-python CUDA 轮子、Ollama 看图模型、.bat 中文乱码），四条均在真机上验证通过
