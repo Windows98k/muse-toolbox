@@ -11,3 +11,4 @@
 ## 已入库记录
 
 - 2026-11-23：`faq/windows-local-ai.md` — Windows 本地 AI 与 Python 实测问答（pip 代理报错、llama-cpp-python CUDA 轮子、Ollama 看图模型、.bat 中文乱码），四条均在真机上验证通过
+- 2026-11-30：`faq/router-bridge.md` — 光猫改桥接 + 双路由器实测问答（桥接配置、PPPoE 密码报错、测速 100M 瓶颈、双路由分频段、600M 宽带换设备），五条均在真实家庭网络上验证通过
