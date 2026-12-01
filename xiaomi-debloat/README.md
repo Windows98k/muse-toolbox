@@ -22,6 +22,7 @@
 
 - 只是把应用从当前用户卸载（`pm uninstall --user 0`），系统文件还在
 - 某个显示 `Failure [not installed]`：这版本没预装，正常，跳过即可
+- `com.mobiletools.systemhelper` 这一行如果报 `Failure [only root can delete system app for a particular user]`：这机型/版本上该包被锁定，跳过即可，不影响其他包，详见 [FAQ.md](./FAQ.md)
 - 删错了：运行 `restore.bat` 恢复，或恢复出厂设置
 - 系统大版本升级后可能需要重跑一次 `debloat.bat`
 - 高通的 `com.qualcomm.qti.services.systemhelper` 是高通自己的服务，不能卸，本脚本不含它
@@ -32,3 +33,7 @@
 - 设置搜「广告服务」→ 关闭
 - 设置搜「用户体验计划」→ 关闭加入
 - 文件管理 / 下载管理 / 应用商店 → 设置里关「个性化推荐」
+
+## 常见问题
+
+见 [FAQ.md](./FAQ.md)：SystemHelper 卸载时报 only root 才能删、恢复时报 `Unknown command: install-existing`。
