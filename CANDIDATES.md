@@ -13,3 +13,4 @@
 - 2026-11-23：`faq/windows-local-ai.md` — Windows 本地 AI 与 Python 实测问答（pip 代理报错、llama-cpp-python CUDA 轮子、Ollama 看图模型、.bat 中文乱码），四条均在真机上验证通过
 - 2026-11-30：`faq/router-bridge.md` — 光猫改桥接 + 双路由器实测问答（桥接配置、PPPoE 密码报错、测速 100M 瓶颈、双路由分频段、600M 宽带换设备），五条均在真实家庭网络上验证通过
 - 2026-12-01：`xiaomi-debloat/FAQ.md` — 小米精简常见问题 2 条（SystemHelper 报 only root 才能删、恢复时报 Unknown command: install-existing），均来自真实 GitHub issue 报错并核实；同时更新 `xiaomi-debloat/README.md` 说明 SystemHelper 报错的跳过办法
+- 2026-12-07：`faq/thinkpad-t420s-linux-mint.md` — ThinkPad T420s 装 Linux Mint 22.3 实测问答（机械硬盘安装、7260 白名单、mSATA/WWAN 槽、摄像头 uvcvideo 重载、Hiddify VPN 模式、装机配置清单），六条均在 T420s 真机上验证通过；同时修复根 README：2026-12-01 的一次更新误删了整个「实测问答」目录，本次已恢复并补上三条链接
