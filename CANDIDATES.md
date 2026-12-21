@@ -15,3 +15,4 @@
 - 2026-12-01：`xiaomi-debloat/FAQ.md` — 小米精简常见问题 2 条（SystemHelper 报 only root 才能删、恢复时报 Unknown command: install-existing），均来自真实 GitHub issue 报错并核实；同时更新 `xiaomi-debloat/README.md` 说明 SystemHelper 报错的跳过办法
 - 2026-12-07：`faq/thinkpad-t420s-linux-mint.md` — ThinkPad T420s 装 Linux Mint 22.3 实测问答（机械硬盘安装、7260 白名单、mSATA/WWAN 槽、摄像头 uvcvideo 重载、Hiddify VPN 模式、装机配置清单），六条均在 T420s 真机上验证通过；同时修复根 README：2026-12-01 的一次更新误删了整个「实测问答」目录，本次已恢复并补上三条链接
 - 2026-12-14：`faq/thinkpad-w500-linux-mint.md` — ThinkPad W500 复活装 Linux Mint 22.3 实测问答（散热器 FRU 选型与满载温度、Clash Verge v1 内核、CMOS 电池更换与 0271、双显卡取舍、音量键无信号、Xfce 缩放方向、Thunar 删除确认），七条均在 W500 真机上验证通过（CMOS 存住设置待下次断电开机复验，文中已注明）
+- 2026-12-21：`faq/home-media-openlist-navidrome.md` — 老笔记本做家庭媒体中转实测问答（OpenList 挂夸克给 Apple TV VidHub、Cookie 驱动绕扫码设备超限、Navidrome 管音频、扫描未完成别误判、M4A/WAV 标签坑、双 IP 填法），七条均在 T420s + Apple TV 真机上验证通过（新视频刷新、切集黑屏关的具体选项未确认，文中已注明）
