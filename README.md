@@ -12,3 +12,4 @@
 - [光猫改桥接 + 双路由器实测问答](./faq/router-bridge.md) — 桥接连接怎么配、PPPoE 报密码错误、测速只有 100M、两台路由器怎么分频段、600M 宽带有没有必要换设备，五条都在真实家庭网络上跑通过的解答。
 - [ThinkPad T420s 装 Linux Mint 22.3 实测问答](./faq/thinkpad-t420s-linux-mint.md) — 机械硬盘能不能装、7260 无线网卡换不换、空着的 mSATA/WWAN 槽装什么、内置摄像头找不到、Hiddify VPN 模式下应用连不上、装完还要配什么，六条都在 T420s 真机上跑通过的解答。
 - [ThinkPad W500 复活装 Linux Mint 22.3 实测问答](./faq/thinkpad-w500-linux-mint.md) — 满载过热关机换散热器、Clash Verge 内核因 CPU 指令集起不来、CMOS 电池没电与换后黑屏报 0271、双显卡选集显还是独显、音量键没信号、Xfce 缩放方向反着来、Thunar 删除确认不生效，七条都在 W500 真机上跑通过的解答。
+- [老笔记本做家庭媒体中转：OpenList + Navidrome 实测问答](./faq/home-media-openlist-navidrome.md) — 没 NAS 用老笔记本当中转、夸克扫码设备超限、VidHub 文件源不显示与断流、tvOS 版 VLC 没 WebDAV、Navidrome 扫描中途库像没了、批量改标签弄坏 M4A 与 WAV 标签不生效、有线无线双 IP 电视填哪个，七条都在真机上跑通过的解答。
