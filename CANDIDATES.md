@@ -16,3 +16,4 @@
 - 2026-12-07：`faq/thinkpad-t420s-linux-mint.md` — ThinkPad T420s 装 Linux Mint 22.3 实测问答（机械硬盘安装、7260 白名单、mSATA/WWAN 槽、摄像头 uvcvideo 重载、Hiddify VPN 模式、装机配置清单），六条均在 T420s 真机上验证通过；同时修复根 README：2026-12-01 的一次更新误删了整个「实测问答」目录，本次已恢复并补上三条链接
 - 2026-12-14：`faq/thinkpad-w500-linux-mint.md` — ThinkPad W500 复活装 Linux Mint 22.3 实测问答（散热器 FRU 选型与满载温度、Clash Verge v1 内核、CMOS 电池更换与 0271、双显卡取舍、音量键无信号、Xfce 缩放方向、Thunar 删除确认），七条均在 W500 真机上验证通过（CMOS 存住设置待下次断电开机复验，文中已注明）
 - 2026-12-21：`faq/home-media-openlist-navidrome.md` — 老笔记本做家庭媒体中转实测问答（OpenList 挂夸克给 Apple TV VidHub、Cookie 驱动绕扫码设备超限、Navidrome 管音频、扫描未完成别误判、M4A/WAV 标签坑、双 IP 填法），七条均在 T420s + Apple TV 真机上验证通过（新视频刷新、切集黑屏关的具体选项未确认，文中已注明）
+- 2026-12-28：`faq/sunshine-moonlight-apple-tv.md` — Windows 笔记本投 Apple TV 玩游戏实测问答（Sunshine + Moonlight 配对、localhost 自签证书警告、延迟约 1 秒降码率/降分辨率无效而切电视游戏模式解决、WiFi 发送端参数、网页闪退从托盘 Restart），五条均在真机上验证通过（切中文界面是否成功未确认，文中已注明）；本周仓库无 open issue（state=all 亦为空），无 issue 可回
