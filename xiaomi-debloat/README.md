@@ -25,6 +25,7 @@
 - `com.mobiletools.systemhelper` 这一行如果报 `Failure [only root can delete system app for a particular user]`：这机型/版本上该包被锁定，跳过即可，不影响其他包，详见 [FAQ.md](./FAQ.md)
 - 删错了：运行 `restore.bat` 恢复，或恢复出厂设置
 - 系统大版本升级后可能需要重跑一次 `debloat.bat`
+- 部分澎湃 OS 4.0 版本不许 shell 卸载/停用系统应用（全部报 only root），包名没变；这种机器可改用 `cmd package suspend` 挂起，详见 [FAQ.md](./FAQ.md) Q3
 - 高通的 `com.qualcomm.qti.services.systemhelper` 是高通自己的服务，不能卸，本脚本不含它
 - 应用商店（com.xiaomi.mipicks）本次未删除
 
@@ -36,4 +37,4 @@
 
 ## 常见问题
 
-见 [FAQ.md](./FAQ.md)：SystemHelper 卸载时报 only root 才能删、恢复时报 `Unknown command: install-existing`。
+见 [FAQ.md](./FAQ.md)：SystemHelper 卸载时报 only root 才能删、恢复时报 `Unknown command: install-existing`、澎湃 OS 4.0 上系统应用全卸不掉时怎么办。
